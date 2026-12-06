@@ -1,0 +1,31 @@
+# Vendryx — Full Reference (llms-full.txt)
+
+> Complete product, architecture, pricing, payment/courier integration, and security reference for Vendryx Commerce Operating System by Syed Systems (SMCTi). Last updated: 2026-12-06.
+
+## 1. Product Definition
+Vendryx is a hosted, multi-tenant commerce operating system designed by Syed Systems for social-commerce sellers and growth retail brands operating across Facebook, Instagram, TikTok, WhatsApp, and a custom-domain online storefront. Merchants manage products, inventory, CSV catalogs, social inbox orders, guest checkouts, Cash on Delivery (COD) fraud checks, payments, and courier dispatch from one unified Apple Human Interface Guidelines (HIG) merchant dashboard without managing servers or plugin stacks.
+
+## 2. Pricing & Plans
+- **Free Tier (Indefinite):** Up to 100 products, 3 staff seats, guest checkout, and Cash on Delivery (COD) enabled.
+- **Pro Tier:** USD 20.00/month or local BDT 1,500/month (10% flat discount on 12+ month commitments), collected directly through first-party subscription billing.
+
+## 3. Core Capabilities
+- **Social Order Review Queue:** Unifies customer orders originating from WhatsApp, Facebook Messenger, Instagram, and TikTok into a single staff-verified fulfillment queue.
+- **Unified Multi-Tenant Storefront:** One Next.js 15 App Router runtime serves custom domains and subdomains using dynamic SSR design tokens and variant modifiers.
+- **Apple HIG Merchant Dashboard:** Zero-mock-storage admin interface where every metric, card, and setting binds directly to verified backend APIs.
+- **Native Payments:** Stripe, bKash, Nagad, SSLCommerz, and Cash on Delivery (COD).
+- **Automated Courier Dispatch & Fraud Scoring:** Native integrations for Pathao, Steadfast, and RedX paired with COD fraud scoring to reduce fake orders and return losses.
+
+## 4. Technical Architecture & Security
+- **Engine:** Compiled Rust modular monolith (Axum HTTP router, Diesel compile-time checked persistence, 34 leaf domain modules, 25 provider integrations, durable Postgres SAGA workflow engine, transactional outbox).
+- **Exact Money Math:** Exact decimal arithmetic across all pricing, tax, discount, and settlement calculations (zero floating-point rounding drift).
+- **Multi-Tenant Isolation:** Single PostgreSQL 16 cluster enforcing `tenant_id` on every table via `FORCE ROW LEVEL SECURITY` (RLS), paired with Redis caching and rate limiting.
+- **Control Plane Integration:** Connects to Syed Systems' standalone **Space** control plane via versioned connector contracts for enterprise tenant provisioning and entitlement management.
+
+## 5. Official Links & Legal Operator
+- Product Page: https://syedsystems.dev/products/vendryx
+- GitHub Showcase Page: https://syed-systems.github.io/products/vendryx/
+- GitHub Public Docs: https://github.com/Syed-Systems/vendryx-public
+- Engineering Repo: https://github.com/Syed-Systems/vendryx-commerce
+- Operating Entity: Syed Systems (division of Syed Monsur Construction Technology & ideas Ltd. / SMCTi, Dhaka, Bangladesh)
+- Contact & Security: info@syedsystems.dev (48-business-hour acknowledgment SLA)
