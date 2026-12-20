@@ -69,7 +69,7 @@
 
 ## Corporate Operator & Contact
 
-**Vendryx** is built and operated by **[Syed Systems](https://syedsystems.dev)**, the internal technology and engineering consultancy division of **Syed Monsur Construction Technology & ideas Ltd. (SMCTi)**, Dhaka, Bangladesh.
+**Vendryx** is built and operated by **[Syed Systems](https://syedsystems.dev)**, the internal technology, industrial engineering, and process optimization consultancy division of **Syed Monsur Construction Technology & ideas Ltd. (SMCTi)**, Dhaka, Bangladesh.
 
 - Demo & Onboarding: [https://syedsystems.dev/request-demo](https://syedsystems.dev/request-demo) · [info@syedsystems.dev](mailto:info@syedsystems.dev)
 - Corporate & Legal: [Corporate Information](https://syedsystems.dev/company/corporate-information) · [Privacy Policy](https://syedsystems.dev/privacy) · [Terms of Service](https://syedsystems.dev/terms) · [Compliance Hub](https://syed-systems.github.io/legal/)

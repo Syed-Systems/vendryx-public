@@ -7,7 +7,7 @@ Vendryx is a hosted, multi-tenant commerce operating system designed by Syed Sys
 
 ## 2. Pricing & Plans
 - **Free Tier (Indefinite):** Up to 100 products, 3 staff seats, guest checkout, and Cash on Delivery (COD) enabled.
-- **Pro Tier:** USD 20.00/month or local BDT 1,500/month (10% flat discount on 12+ month commitments), collected directly through first-party subscription billing.
+- **Pro Tier:** USD 20.00/month or local BDT 2,200/month (10% flat discount on 12+ month commitments), collected directly through first-party subscription billing.
 
 ## 3. Core Capabilities
 - **Social Order Review Queue:** Unifies customer orders originating from WhatsApp, Facebook Messenger, Instagram, and TikTok into a single staff-verified fulfillment queue.
