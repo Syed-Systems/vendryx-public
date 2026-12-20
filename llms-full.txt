@@ -23,6 +23,7 @@ Vendryx is a hosted, multi-tenant commerce operating system designed by Syed Sys
 - **Control Plane Integration:** Connects to Syed Systems' standalone **Space** control plane via versioned connector contracts for enterprise tenant provisioning and entitlement management.
 
 ## 5. Official Links & Legal Operator
+- Website: https://getvendryx.com
 - Product Page: https://syedsystems.dev/products/vendryx
 - GitHub Showcase Page: https://syed-systems.github.io/products/vendryx/
 - GitHub Public Docs: https://github.com/Syed-Systems/vendryx-public

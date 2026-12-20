@@ -10,7 +10,8 @@
   <p><strong>Multi-tenant social commerce and Cash on Delivery (COD) operating system by Syed Systems.</strong></p>
   <p>Unify WhatsApp, Facebook, Instagram, TikTok, and custom-domain storefronts with native regional payments, courier dispatch, fraud scoring, and PostgreSQL Row-Level Security.</p>
   <p>
-    <strong><a href="https://syedsystems.dev/products/vendryx">Official Product Page</a></strong> &middot;
+    <strong><a href="https://getvendryx.com">Vendryx Website</a></strong> &middot;
+    <a href="https://syedsystems.dev/products/vendryx">Official Product Page</a> &middot;
     <a href="https://syed-systems.github.io/products/vendryx/">Showcase Page</a> &middot;
     <a href="./docs/use-cases-and-problems.md">Problems Solved</a> &middot;
     <a href="./docs/compare-commerce-platforms.md">Comparisons</a> &middot;
@@ -35,6 +36,7 @@
 
 | Resource | Destination | Notes |
 | :--- | :--- | :--- |
+| **Vendryx Website** | **[getvendryx.com](https://getvendryx.com)** | Live product site for merchants. |
 | **Official Product Page** | **[syedsystems.dev/products/vendryx](https://syedsystems.dev/products/vendryx)** | Product overview, capabilities, and merchant onboarding. |
 | **GitHub Pages Showcase** | **[syed-systems.github.io/products/vendryx/](https://syed-systems.github.io/products/vendryx/)** | Static SSR product showcase with Schema.org JSON-LD. |
 | **Engineering Repository** | **[Syed-Systems/vendryx-commerce](https://github.com/Syed-Systems/vendryx-commerce)** | Rust commerce engine, storefront runtime, and merchant dashboard repository. |
